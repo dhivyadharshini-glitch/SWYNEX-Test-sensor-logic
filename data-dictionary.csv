@@ -1,0 +1,7 @@
+field_name,description
+sample_id,Unique ID for each sensor sample
+timestamp,Date and time of sample collection in UTC
+sensor,Sensor type (voltage current or temperature)
+value,Recorded sensor value
+threshold,Maximum allowed value for comparison
+status,Current sample status (open pending or closed)

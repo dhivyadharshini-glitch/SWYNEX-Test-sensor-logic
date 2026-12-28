@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+TC01,Missing sample detection,SAMPLE-0002 should be detected,SAMPLE-0002 detected,PASS,Terminal output
+TC02,Out-of-range detection,Value above threshold should be detected,SAMPLE-0003 detected as OUT OF RANGE,PASS,Terminal output
+TC03,Normal value detection,Value within threshold should be NORMAL,SAMPLE-0001 detected as NORMAL,PASS,Terminal output
